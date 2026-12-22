@@ -16,3 +16,15 @@
 
 ## 3. Integrity Checking in Linux
 ลิงก์ส่งงาน: [Integrity Checking](https://rapbeerpakawat-max.github.io/Integrity_Checking)
+
+______________________________________________________________________________________________________________________________________
+
+## ส่งงานกลุ่ม
+### 1. 5.3.5 Lab: Configure a Remote Access VPN , 5.3.6 Lab: Configure a VPN Connection iPad
+ลิงก์ส่งงาน: [Lab](https://phannakorn0257.github.io/VPN)
+
+### 2. Security Controls
+ลิงก์ส่งงาน: [CCTV , Anticvirus](https://midrakfanpleng.github.io/Anticvirus)
+
+### 3. Let's Collab
+ลิงก์ส่งงาน: [Let's Collab](https://nichakornlee.github.io/Lets-Collab)

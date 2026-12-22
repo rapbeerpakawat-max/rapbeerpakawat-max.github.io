@@ -18,7 +18,7 @@
 ลิงก์ส่งงาน: [Integrity Checking](https://rapbeerpakawat-max.github.io/Integrity_Checking)
 
 ### 4. X'Mas & NY 2027 Card - Steganography
-ลิงก์ส่งงาน: [Integrity Checking](https://rapbeerpakawat-max.github.io/Steg)
+ลิงก์ส่งงาน: [X'Mas & NY 2027 Card](https://rapbeerpakawat-max.github.io/Steg)
 
 ______________________________________________________________________________________________________________________________________
 

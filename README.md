@@ -14,7 +14,7 @@
 
 ลิงก์ส่งงาน: [Cryptology](https://rapbeerpakawat-max.github.io/Cryptology)
 
-## 3. Integrity Checking in Linux
+### 3. Integrity Checking in Linux
 ลิงก์ส่งงาน: [Integrity Checking](https://rapbeerpakawat-max.github.io/Integrity_Checking)
 
 ______________________________________________________________________________________________________________________________________

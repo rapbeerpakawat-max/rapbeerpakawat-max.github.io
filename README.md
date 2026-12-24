@@ -30,4 +30,4 @@ ________________________________________________________________________________
 ลิงก์ส่งงาน: [CCTV , Anticvirus](https://midrakfanpleng.github.io/Anticvirus)
 
 ### 3. Let's Collab
-ลิงก์ส่งงาน: [Let's Collab](https://nichakornlee.github.io/Lets-Collab)
+ลิงก์ส่งงาน: [Let's Collab](https://rapbeerpakawat-max.github.io/Lets-Collab)

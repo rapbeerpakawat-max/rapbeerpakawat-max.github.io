@@ -27,7 +27,7 @@ ________________________________________________________________________________
 ลิงก์ส่งงาน: [Lab](https://phannakorn0257.github.io/VPN)
 
 ### 2. Security Controls
-ลิงก์ส่งงาน: [CCTV , Anticvirus](https://midrakfanpleng.github.io/Anticvirus)
+ลิงก์: [CCTV](https://rapbeerpakawat-max.github.io/CCTV) , [Antivirus](https://rapbeerpakawat-max.github.io/Antivirus)
 
 ### 3. Let's Collab
 ลิงก์ส่งงาน: [Let's Collab](https://rapbeerpakawat-max.github.io/Lets-Collab)

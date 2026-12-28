@@ -33,7 +33,7 @@ CCTV จัดเป็น Detective Control เนื่องจากมี�
 
 ## รูปภาพสมาชิกในกลุ่ม
 
-![Group](images/group.jpg)
+![Group](images/group.png)
 
 ## รายชื่อสมาชิกในกลุ่ม
 

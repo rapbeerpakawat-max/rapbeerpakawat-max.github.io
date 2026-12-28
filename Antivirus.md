@@ -34,7 +34,7 @@ Antivirus จัดเป็น Preventative Control เนื่องจาก
 
 ## รูปภาพสมาชิกในกลุ่ม
 
-![Group](images/group.jpg)
+![Group](images/group.png)
 
 ## รายชื่อสมาชิกในกลุ่ม
 
